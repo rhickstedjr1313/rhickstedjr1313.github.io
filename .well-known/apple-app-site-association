@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "57U6H928Q4.com.example.OllamaClient-iOS",
+        "paths": ["/meta-callback", "/meta-callback/*"]
+      },
+      {
+        "appID": "57U6H928Q4.com.halo.activities",
+        "paths": ["/meta-callback", "/meta-callback/*"]
+      }
+    ]
+  }
+}
